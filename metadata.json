@@ -1,0 +1,6 @@
+{
+  "name": "Diery Fast Food",
+  "description": "Découvrez Diery Fast Food à travers une expérience cinématographique dédiée à l'art du burger moderne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

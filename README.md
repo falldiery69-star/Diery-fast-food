@@ -1,11 +1,23 @@
-<div align="center">
+# Diery Fast Food
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Site vitrine en français de Diery Fast Food, construit avec React, TypeScript et Vite. L’expérience d’origine est conservée, avec ses cinq chapitres et ses médias.
 
-  <h1>Built with AI Studio</h2>
+## Développement
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Prérequis : Node.js 22 et pnpm 11.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+pnpm install
+pnpm dev
+```
 
-</div>
+Vérifications et compilation :
+
+```bash
+pnpm lint
+pnpm build
+```
+
+## Publication
+
+Le workflow GitHub Actions `.github/workflows/pages.yml` construit le site puis le publie sur GitHub Pages à chaque mise à jour de `main`. Dans les paramètres du dépôt, GitHub Pages doit utiliser **GitHub Actions** comme source de publication.
